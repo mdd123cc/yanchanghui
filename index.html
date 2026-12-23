@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>万兽之王 | 薛之谦巡回演唱会</title>
+<body class="home">
+<canvas aria-label="演唱会三维场馆"></canvas>
+<main id="intro">
+ <div class="mast"><strong>万 兽 之 王</strong><span>赣 州 百 场</span></div>
+ <div class="city"><b>赣 州</b><small>G A N Z H O U</small><hr><strong>四面台</strong><span>16 个内场分区</span></div>
+ <footer><div class="quick"><span>选择视角</span><button data-view="场馆全景">全场</button><button data-view="C04">C04</button><button data-view="C05">C05</button><button data-view="C2">内场</button></div>
+ <button id="enter">进入场馆 <i data-lucide="arrow-up-right"></i></button></footer>
+</main>
+<output id="location" hidden></output>
+<output id="lockedHint" hidden>歌曲播放期间请勿点击</output>
+<header><button id="back" title="返回首页"><i data-lucide="arrow-left"></i></button>万 兽 之 王</header>
+<aside><button id="help" title="操作说明"><i data-lucide="circle-help"></i></button><button id="full" title="全屏"><i data-lucide="maximize"></i></button></aside>
+<section><button id="plus" title="放大"><i data-lucide="plus"></i></button><button id="minus" title="缩小"><i data-lucide="minus"></i></button><button id="reset" title="重置视角"><i data-lucide="rotate-ccw"></i></button></section>
+<nav>
+<button id="view"><i data-lucide="scan-eye"></i>切换视角</button>
+<button id="tracks" aria-expanded="false"><i data-lucide="list-video"></i>演出曲目</button>
+<button id="light"><i data-lucide="spotlight"></i>灯光模式</button>
+<button id="screen"><i data-lucide="panels-top-left"></i>屏幕升降</button>
+<button id="spin" aria-pressed="false"><i data-lucide="orbit"></i>自动环绕</button>
+<button id="shot"><i data-lucide="camera"></i>截图</button>
+<div id="menu" hidden></div>
+<div id="player" hidden>
+ <div class="set-heading"><strong>演出曲目</strong><small id="status" role="status"></small><button id="closePlayer" title="收起曲目"><i data-lucide="x"></i></button></div>
+ <div id="track" role="group" aria-label="演出曲目"></div>
+ <div class="timeline"><time id="elapsed">00:00</time><input id="seek" aria-label="播放进度" type="range" min="0" max="0" step="0.1" value="0" disabled><time id="duration">--:--</time></div>
+ <div class="transport">
+ <button id="mute" title="静音" aria-pressed="false"><i data-lucide="volume-2"></i><i data-lucide="volume-x"></i></button>
+ <button id="restart" title="重新播放"><i data-lucide="rotate-ccw"></i></button>
+ <button id="play" title="播放预览"><i data-lucide="play"></i><i data-lucide="pause"></i></button>
+ <button id="stop" title="停止预演"><i data-lucide="square"></i></button></div>
+</div>
+</nav>
+<dialog><button id="close" title="关闭"><i data-lucide="x"></i></button><h3>操作说明</h3><p>拖动转向，滚轮或双指捏合缩放。点击右侧回转箭头恢复全景。</p><p>在「切换视角」中选择体育场外观、内场、看台或舞台。俯瞰时可直接点选内场区号。</p><p>看台按 A、B、C、E 四面分区，由内到外分四圈。灰色遮挡区不开放。</p><p>排数、列数与视角均为模拟，不代表实际票务或现场视线。</p></dialog>
+<script type="module" src="/main.js"></script>
+</body></html>

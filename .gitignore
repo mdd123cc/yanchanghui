@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.tmp/
+
+ganzhou-site.zip
+normal video11.mp4
+fenzhuan.mp4
+yiwai.mp4
+peiniquliulang.mp4
+
+# Raw concert footage; the processed clips used by the site live in media/.
+意外.mp4
+粉钻.mp4
+陪你去流浪.mp4
+
+# Unrelated workspace projects and generated video deliverables.
+musubi/
+your-name/
+exports/
